@@ -56,6 +56,8 @@ To get this project up and running on your local machine, follow these steps:
 If you have any questions or comments about the NextWork Web Project, please contact:
 Emmanuel Opoku - (Email: opoku9964@gmail.com)
 
+- [LinkedIn](https://www.linkedin.com/in/emmanuel-opoku-94731a204/)
+
 <br>
 
 ## Conclusion
